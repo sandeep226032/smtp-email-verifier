@@ -1,0 +1,36 @@
+{
+  "name": "smtp-email-verifier",
+  "version": "1.0.0",
+  "main": "./src/verifier.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+   "exports": {
+    ".": "./src/verifier.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/smtp-email-verifier.git"
+  },
+  "files": [
+    "src",
+    
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "smtp",
+    "email",
+    "verification",
+    "dns",
+    "mx",
+    "validator"
+  ],
+  "author": "Sandeep Nandi",
+  "license": "MIT",
+  "type": "module",
+  "description": "SMTP-based email verification module with DNS MX lookup and typo detection",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
