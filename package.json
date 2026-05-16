@@ -1,5 +1,5 @@
 {
-  "name": "smtp-email-verifier",
+  "name": "sn-smptp-email-verifier",
   "version": "1.0.0",
   "main": "./src/verifier.js",
   "scripts": {
@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/smtp-email-verifier.git"
+    "url": "https://github.com/sandeep226032/smtp-email-verifier.git"
   },
   "files": [
     "src",
